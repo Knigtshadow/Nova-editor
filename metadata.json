@@ -1,0 +1,6 @@
+{
+  "name": "NovaCut AI Studio",
+  "description": "Professional Android tablet video editing & motion graphics workstation with After Effects-grade keyframing, infinite layering, Google Sign-In, and autonomous Gemini & Veo video intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

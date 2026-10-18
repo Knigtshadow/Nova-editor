@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stylized Video Slate / Frame Box -->
+    <path
+        android:pathData="M28,32 h52 a6,6 0 0,1 6,6 v32 a6,6 0 0,1 -6,6 h-52 a6,6 0 0,1 -6,-6 v-32 a6,6 0 0,1 6,-6 z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#3300F0FF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="22"
+                android:startY="32"
+                android:endX="86"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#3300F0FF" />
+                <item android:offset="1.0" android:color="#228A2BE2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cutting Strip Top Bar -->
+    <path
+        android:pathData="M22,38 h64"
+        android:strokeWidth="1.5"
+        android:strokeColor="#6600F0FF" />
+
+    <!-- Play Triangle with vibrant neon gradient -->
+    <path
+        android:pathData="M46,43 L68,54 L46,65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="43"
+                android:endX="68"
+                android:endY="65"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00F0FF" />
+                <item android:offset="0.5" android:color="#7B2CBF" />
+                <item android:offset="1.0" android:color="#9D4EDD" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Keyframe Diamonds below -->
+    <path
+        android:pathData="M38,54 L41,51 L44,54 L41,57 Z"
+        android:fillColor="#FFB703" />
+
+    <!-- AI Sparkle Top-Right -->
+    <path
+        android:pathData="M76,28 C76,32 78,34 82,34 C78,34 76,36 76,40 C76,36 74,34 70,34 C74,34 76,32 76,28 Z"
+        android:fillColor="#00F0FF" />
+
+    <path
+        android:pathData="M32,70 C32,72 33,73 35,73 C33,73 32,74 32,76 C32,74 31,73 29,73 C31,73 32,72 32,70 Z"
+        android:fillColor="#39FF14" />
+</vector>
